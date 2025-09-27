@@ -21,7 +21,8 @@
       class="text-9xl font-bold font-['Glue_Gun'] tracking-wider"
       data-aos="fade-down"
       data-aos-easing="linear"
-      data-aos-duration="1000"
+      data-aos-duration="500"
+      data-aos-delay="500"
     >
       Comming Soon
     </h1>
@@ -29,12 +30,17 @@
       class="absolute opacity-50 text-gray-700 mt-[7rem] text-9xl font-bold font-['Glue_Gun'] tracking-wider"
       data-aos="fade-down"
       data-aos-easing="linear"
-      data-aos-duration="1500"
+      data-aos-duration="500"
+      data-aos-delay="1000"
     >
       Comming Soon
     </h1>
     <h1
       class="absolute text-black mt-[14rem] text-9xl font-bold font-['Glue_Gun'] tracking-wider"
+      data-aos="fade-down"
+      data-aos-easing="linear"
+      data-aos-duration="500"
+      data-aos-delay="1500"
     >
       Comming Soon
     </h1>

@@ -52,12 +52,15 @@ useHead({
     </header>
     <USeparator v-if="!isScrolled" orientation="horizontal" />
     <main class="flex-1 container mx-auto">
-      <Transition name="fade" mode="out-in"> CEK </Transition>
       <slot />
     </main>
     <USeparator orientation="horizontal" class="mt-3" />
 
-    <footer class="container mx-auto p-4 md:p-8 w-screen">
+    <footer
+      class="container mx-auto p-4 md:p-8 w-screen"
+      data-aos="zoom-in"
+      data-aos-duration="500"
+    >
       <div
         class="absolute left-1/2 -translate-x-1/2 border w-7/8 mx-auto rounded-3xl overflow-hidden"
       >

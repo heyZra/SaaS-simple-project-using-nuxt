@@ -3,6 +3,7 @@
   "dependencies": {
     "@nuxt/ui": "^3.3.3",
     "@vueuse/motion": "^3.0.3",
+    "aos": "^2.3.4",
     "nuxt": "^4.0.3",
     "typescript": "^5.6.3",
     "vue": "^3.5.20",
@@ -17,5 +18,8 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"
   },
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "@types/aos": "^3.0.7"
+  }
 }
