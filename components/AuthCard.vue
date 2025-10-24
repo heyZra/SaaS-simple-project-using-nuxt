@@ -19,10 +19,8 @@ const isLogin = computed(() => props.mode === "login");
     variant="solid"
     class="rounded-3xl bg-linear-to-t from-[#e1e9b5] to-[#a7a4a4] px-4 pt-3"
   >
-    <div class="grid grid-cols-5">
-      <div
-        class="col-span-2 transition-all duration-500 relative h-full flex flex-col"
-      >
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="flex flex-col">
         <div
           class="rounded-full border py-1 w-fit px-4 transition-all duration-700"
         >
@@ -142,7 +140,7 @@ const isLogin = computed(() => props.mode === "login");
           </div>
         </div>
       </div>
-      <div class="col-span-3">
+      <div class="sm:hidden md:flex justify-center items-center">
         <img
           src="/assets/image/meeting-project.png"
           alt="Team meeting"

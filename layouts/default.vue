@@ -25,24 +25,24 @@ useHead({
     <header
       ref="headerRef"
       :class="[
-        'sticky top-0 z-10 bg-black/25 bg-clip-padding transition-all duration-700',
+        'sticky top-0 z-10 bg-black/25 bg-clip-padding transition-all duration-700 mx-auto',
         isScrolled
-          ? 'w-2/3 mx-auto top-4 rounded-full px-4 backdrop-filter backdrop-blur-sm '
+          ? 'w-2/3 top-4 rounded-full px-4 backdrop-filter backdrop-blur-sm '
           : 'w-full',
       ]"
     >
       <div class="container mx-auto px-4 py-4">
-        <div class="flex justify-between items-center">
-          <h1 class="text-xl font-bold">Project SaaS</h1>
+        <div class="flex justify-between sm:text-sm md:text-lg">
+          <h1 class="font-bold md:text-xl">Project SaaS</h1>
           <div>
-            <ul class="flex space-x-4">
+            <ul class="flex space-x-4 items-center">
               <li><NuxtLink to="/">Home</NuxtLink></li>
               <li><NuxtLink to="/pricing">Pricing</NuxtLink></li>
               <li><NuxtLink to="/contact">Contact Us</NuxtLink></li>
             </ul>
           </div>
           <div>
-            <ul class="flex space-x-4">
+            <ul class="flex space-x-4 items-center">
               <li><NuxtLink to="/register">Sign Up</NuxtLink></li>
               <li><NuxtLink to="/login">Login</NuxtLink></li>
             </ul>

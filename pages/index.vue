@@ -6,19 +6,19 @@
   </div>
   <div class="absolute inset-0 flex flex-col items-center justify-center">
     <span
-      class="absolute bg-[#83bb8f] mr-[50rem] mb-[12rem] rounded-2xl px-4"
+      class="hidden lg:block absolute bg-[#83bb8f] mr-[50rem] mb-[12rem] rounded-2xl px-4"
       data-aos="fade-right"
     >
       <UIcon name="i-lucide-move-right" class="text-black" size="45" />
     </span>
     <span
-      class="absolute bg-[#83bb8f] ml-[50rem] mt-[24rem] rounded-2xl px-3"
+      class="hidden lg:block absolute bg-[#83bb8f] ml-[50rem] mt-[24rem] rounded-2xl px-3"
       data-aos="fade-left"
     >
       <UIcon name="i-lucide-move-left" class="text-black" size="45" />
     </span>
     <h1
-      class="text-9xl font-bold font-['Glue_Gun'] tracking-wider"
+      class="sm:text-8xl md:text-9xl sm:absolute font-bold font-['Glue_Gun'] tracking-wider"
       data-aos="fade-down"
       data-aos-easing="linear"
       data-aos-duration="500"
@@ -27,7 +27,7 @@
       Comming Soon
     </h1>
     <h1
-      class="absolute opacity-50 text-gray-700 mt-[7rem] text-9xl font-bold font-['Glue_Gun'] tracking-wider"
+      class="sm:text-8xl md:text-9xl sm:mt-[5rem] md:mt-[7rem] absolute opacity-50 text-gray-700 font-bold font-['Glue_Gun'] tracking-wider"
       data-aos="fade-down"
       data-aos-easing="linear"
       data-aos-duration="500"
@@ -36,7 +36,7 @@
       Comming Soon
     </h1>
     <h1
-      class="absolute text-black mt-[14rem] text-9xl font-bold font-['Glue_Gun'] tracking-wider"
+      class="sm:text-8xl md:text-9xl sm:mt-[12rem] md:mt-[14rem] absolute text-black font-bold font-['Glue_Gun'] tracking-wider"
       data-aos="fade-down"
       data-aos-easing="linear"
       data-aos-duration="500"
